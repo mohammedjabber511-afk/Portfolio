@@ -1,1 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mohamed Jabber">
+    <meta name="description" content="Portfolio Project">
+    <meta name="keywords" content="Mohammed, Content, HTML, CSS, JavaScript, Design">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Portfolio Project">
+    <meta property="og:description" content="Portfolio Project">
+    <meta property="og:type" content="website">
+    <title>Mohamed Jabber | Portfolio</title>
+    <link rel="stylesheet" href="Portfolio.css">
+    <link rel="icon" href="Minimalist_Portfolio_2025_Logo.png">
+</head>
+<body>
 
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#Hero-Section" class="nav-logo">MJ<span>.dev</span></a>
+            <ul class="nav-links">
+                <li><a href="#About-Me-Section">About</a></li>
+                <li><a href="#Skills-Section">Skills</a></li>
+                <li><a href="#Projects-Section">View Projects</a></li>
+                <li><a href="#Certificates-Section">Certificates</a></li>
+                <li><a href="#Contact-Me-Section">Contact Me</a></li>
+            </ul>
+            <button type="button" id="theme-toggle" class="theme-btn" title="Switch Theme">🌙 Dark</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="Hero-Section">
+        <div class="hero-card">
+            <span class="hero-badge">Front-End &amp; Back-End Developer in Training</span>
+            <h1>Mohammed's Portfolio</h1>
+            <p class="hero-subtitle">
+                I'm <strong>Mohamed Jabber</strong>, a Developer in Training (<span id="typing-text">HTML 5 / CSS 3 / JavaScript 5</span>)
+            </p>
+            <p class="hero-desc">
+                I build modern websites, dashboards, and full-stack web applications
+            </p>
+            <div class="hero-actions">
+                <a href="#Projects-Section" class="btn-primary">View Projects</a>
+                <a href="#Certificates-Section" class="btn-secondary">Certificates</a>
+                <a href="#Contact-Me-Section" class="btn-secondary">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <!-- Stats Section -->
+        <section class="content-section" id="Stats-Section">
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <span class="stat-number" data-target="3" data-suffix="+">3+</span>
+                    <p class="stat-label">Years of Experience</p>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number" id="total-projects-stat" data-target="14" data-suffix="">14</span>
+                    <p class="stat-label">Total Projects</p>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number" id="total-certs-stat" data-target="0" data-suffix="">0</span>
+                    <p class="stat-label">Certificates</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="content-section" id="About-Me-Section">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-card">
+                <p>
+                    I'm <strong>Mohamed Jabber</strong>, a passionate Grade 10
+                    student and aspiring Full-Stack Developer focused on building clean, responsive,
+                    and user-friendly web interfaces. I specialize in turning ideas into modern websites
+                    using <strong>HTML5</strong>, <strong>CSS3</strong>, and <strong>JavaScript</strong>, with a strong
+                    attention to structured design and interactive user experiences. I'm constantly expanding my technical
+                    skills through hands-on projects—ranging from landing pages to interactive smart-home dashboards and full-stack systems—driven
+                    by continuous learning and problem-solving.
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="content-section" id="Skills-Section">
+            <div class="section-header">
+                <h2>Skills</h2>
+                <div class="section-line"></div>
+            </div>
+            <p class="section-intro">
+                I have experience with the following technologies. Here are the technologies I currently work with:
+            </p>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-info">
+                        <span class="skill-name">HTML 5</span>
+                        <span class="skill-level">Semantic &amp; SEO</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 95%;"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-info">
+                        <span class="skill-name">CSS 3</span>
+                        <span class="skill-level">Flexbox, Grid &amp; Responsive</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-info">
+                        <span class="skill-name">JavaScript 5</span>
+                        <span class="skill-level">DOM, Events &amp; LocalStorage</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 75%;"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-info">
+                        <span class="skill-name">Python / FastAPI</span>
+                        <span class="skill-level">Back-End &amp; REST APIs</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 70%;"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="content-section" id="Projects-Section">
+            <div class="section-header">
+                <h2>Projects</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- Interactive Filter & Search Controls -->
+            <div class="projects-controls">
+                <div class="filter-buttons">
+                    <button type="button" class="filter-btn active" data-filter="all">All Projects (14)</button>
+                    <button type="button" class="filter-btn" data-filter="level1">Level 1 (HTML 5 / CSS 3)</button>
+                    <button type="button" class="filter-btn" data-filter="level2">Level 2 (HTML 5 / CSS 3 / JS 5)</button>
+                    <button type="button" class="filter-btn" data-filter="level3">Level 3 (Front-end / Back-end)</button>
+                </div>
+                <input type="text" id="project-search" class="search-input" placeholder="Search projects by name...">
+            </div>
+
+            <!-- Level 1 Projects -->
+            <div class="level-group" data-group="level1">
+                <h3 class="level-title">Level 1 Projects (HTML 5 / CSS 3)</h3>
+                <div class="project-list">
+                    <article class="project-card" data-category="level1">
+                        <span class="project-tag">HTML5 &bull; CSS3</span>
+                        <h4 class="project-title">⚽ Real Madrid Website</h4>
+                        <p>An interactive fan hub dedicated to Real Madrid CF, showcasing club history, squad profiles, and match highlights with a clean, responsive layout.</p>
+                        <div class="project-links">
+                            <a href="https://realmadrid-phi-eight.vercel.app" target="_blank">Vercel</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="level1">
+                        <span class="project-tag">HTML5 &bull; CSS3</span>
+                        <h4 class="project-title">☕ Mazaya Cafe</h4>
+                        <p>An inviting café storefront featuring an organized menu showcase, warm color palette, and mobile-friendly section layouts.</p>
+                        <div class="project-links">
+                            <a href="https://coffeshop-ecru.vercel.app" target="_blank">Vercel</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="level1">
+                        <span class="project-tag">HTML5 &bull; CSS3</span>
+                        <h4 class="project-title">📖 Quran Landing Page</h4>
+                        <p>A serene, distraction-free platform designed for reading and listening to the Holy Quran, built with accessible typography and structured navigation.</p>
+                        <div class="project-links">
+                            <a href="https://quranlanding-six.vercel.app" target="_blank">Vercel</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="level1">
+                        <span class="project-tag">HTML5 &bull; CSS3</span>
+                        <h4 class="project-title">🎮 Battle Zoon</h4>
+                        <p>A dynamic gaming landing page built with bold visual hierarchy, character spotlights, and call-to-action sections.</p>
+                        <div class="project-links">
+                            <a href="https://battlezoon.vercel.app" target="_blank">Vercel</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="level1">
+                        <span class="project-tag">HTML5 &bull; CSS3</span>
+                        <h4 class="project-title">💻 TechBite</h4>
+                        <p>A sleek corporate landing page for a modern tech brand, emphasizing clean grid alignment, service breakdowns, and brand identity.</p>
+                        <div class="project-links">
+                            <a href="https://techbite-pink.vercel.app" target="_blank">Vercel</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="level1">
+                        <span class="project-tag">HTML5 &bull; CSS3</span>
+                        <h4 class="project-title">🍽️ Food Recipe</h4>
+                        <p>A structured culinary showcase displaying step-by-step recipes, ingredient lists, and appetizing food photography cards.</p>
+                        <div class="project-links">
+                            <a href="https://recipelanding.vercel.app" target="_blank">Vercel</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="level1">
+                        <span class="project-tag">HTML5 &bull; CSS3</span>
+                        <h4 class="project-title">🏠 Smart Home v1</h4>
+                        <p>First functional iteration of the SynapTech Home interface, establishing core room zones, device status tables, and structured CSS styling.</p>
+                        <div class="project-links">
+                            <a href="https://smarthome-v1-eight.vercel.app/" target="_blank">Vercel</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="level1">
+                        <span class="project-tag">HTML5 &bull; CSS3</span>
+                        <h4 class="project-title">🏠 Smart Home v2</h4>
+                        <p>Upgraded dashboard design featuring refined box-model layouts, interactive support forms, and improved visual feedback across zones.</p>
+                        <div class="project-links">
+                            <a href="https://smarthome-v2.vercel.app/" target="_blank">Vercel</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="level1">
+                        <span class="project-tag">HTML5 &bull; CSS3</span>
+                        <h4 class="project-title">🛍️ MegaStore v1</h4>
+                        <p>Initial multi-page storefront layout with category cards, product grids, and structured navigation built with HTML5 and CSS3.</p>
+                        <div class="project-links">
+                            <a href="https://megastoreproject.vercel.app/" target="_blank">Vercel</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Level 2 Projects -->
+            <div class="level-group" data-group="level2">
+                <h3 class="level-title">Level 2 Projects (HTML 5 / CSS 3 / JavaScript 5)</h3>
+                <div class="project-list">
+                    <article class="project-card featured-card" data-category="level2">
+                        <span class="project-tag">HTML5 &bull; CSS3 &bull; JS5</span>
+                        <h4 class="project-title">⚡ Smart Home v3</h4>
+                        <p>A full-featured interactive smart-home control center with real-time environmental simulations, Alexa AI assistant logs, persistent local storage, and a dedicated Admin database panel.</p>
+                        <div class="project-links">
+                            <a href="https://smarthome-v3-tau.vercel.app/" target="_blank">Vercel</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card featured-card" data-category="level2">
+                        <span class="project-tag">HTML5 &bull; CSS3 &bull; JS5</span>
+                        <h4 class="project-title">🛒 MegaStore v2</h4>
+                        <p>Interactive multi-page e-commerce store featuring Dark/Light mode, a persistent shopping cart, daily rotating Top Items, live search, and multiple store branches.</p>
+                        <div class="project-links">
+                            <a href="https://megastore-v2.vercel.app/" target="_blank">Vercel</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card featured-card" data-category="level2">
+                        <span class="project-tag">HTML5 &bull; CSS3 &bull; JS5</span>
+                        <h4 class="project-title">💰 FinTrack</h4>
+                        <p>Interactive budget and expense dashboard featuring real-time balance calculation, income/expense &amp; category filtering, confirmation reset, Dark/Light mode, and persistent localStorage.</p>
+                        <div class="project-links">
+                            <a href="https://expense-budget-tracker-v1.vercel.app/" target="_blank">Vercel</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Level 3 Projects (Front-end / Back-end) -->
+            <div class="level-group" data-group="level3">
+                <h3 class="level-title">Level 3 Projects (Front-end / Back-end)</h3>
+                <div class="project-list">
+                    <article class="project-card featured-card level3-card" data-category="level3">
+                        <span class="project-tag">Full-Stack &bull; FastAPI &bull; JS</span>
+                        <h4 class="project-title">🏫 Smart Classroom System</h4>
+                        <p>A complete full-stack classroom management platform with role-based authentication (Owner/Admin/Teacher/Student), daily attendance tracking, interactive Q&amp;A forum with voice/image uploads, online exams, and live sensor control.</p>
+                        <div class="project-links">
+                            <a href="https://mohammedjabber511-afk.github.io/Smart-ClassRoom/" target="_blank">Git Hub</a>
+                            <a href="https://smart-classroom-production-84acd261.up.railway.app" target="_blank">Railway</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <p id="no-results-msg" class="no-results hidden">No projects matched your search.</p>
+        </section>
+
+        <!-- Certificates Section -->
+        <section class="content-section" id="Certificates-Section">
+            <div class="section-header">
+                <h2>Certificates</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div id="certificates-grid" class="certs-grid"></div>
+            <p id="no-certs-msg" class="no-results hidden">No certificates added yet. Add entries to <code>PORTFOLIO_CERTIFICATES</code> in <code>Portfolio.js</code>.</p>
+        </section>
+
+        <!-- Contact Me Section -->
+        <section class="content-section" id="Contact-Me-Section">
+            <div class="section-header">
+                <h2>Contact Me</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-card">
+                <p class="section-intro">Here Are My Social Accounts &amp; Direct Contact Info:</p>
+
+                <div class="social-links">
+                    <a href="https://x.com/jabberabdukbc7/photo" target="_blank">Twitter / X</a>
+                    <a href="https://www.facebook.com/content/insights/?content_id=UzpfSTEwMDA1MTYzNjk4MTM4MzoxNTQzMzk2MzUwNzI0OTE2OjIzOTE4Mzk0MjEzMzc2MjY%3D&entry_point=ProdashCometContentLibraryTable" target="_blank">Facebook</a>
+                    <a href="https://www.youtube.com/@mohammedjabber7462" target="_blank">YouTube</a>
+                </div>
+
+                <div class="direct-contact">
+                    <div class="contact-item">
+                        <a href="mailto:mohammed.jabber511@gmail.com">mohammed.jabber511@gmail.com</a>
+                        <button type="button" class="copy-btn" data-copy="mohammed.jabber511@gmail.com">Copy Email</button>
+                    </div>
+                    <div class="contact-item">
+                        <a href="tel:+201090552284">+20 109 055 2284</a>
+                        <button type="button" class="copy-btn" data-copy="+201090552284">Copy Phone</button>
+                    </div>
+                </div>
+                <span id="copy-toast" class="copy-toast hidden">✓ Copied to clipboard!</span>
+            </div>
+        </section>
+    </main>
+
+    <!-- Certificate Image Lightbox Modal -->
+    <div id="cert-modal" class="cert-modal hidden" role="dialog" aria-modal="true">
+        <div class="cert-modal-content">
+            <button type="button" id="close-cert-modal" class="cert-modal-close" title="Close">✕</button>
+            <img id="cert-modal-img" src="" alt="Certificate Preview">
+            <h4 id="cert-modal-title"></h4>
+            <p id="cert-modal-meta"></p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; <span id="current-year"></span> Mohamed Jabber. All rights reserved.</p>
+    </footer>
+
+    <button type="button" id="back-to-top" class="back-to-top hidden" title="Back to Top">↑</button>
+
+    <script src="Portfolio.js"></script>
+</body>
+</html>
